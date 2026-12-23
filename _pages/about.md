@@ -18,6 +18,7 @@ My **research interests** include:
 ======
 Recent updates and highlights:
 <ul id="news-list">
+  <li class="news-item">[2026/12] One paper is accepted by TVCG </li>
   <li class="news-item">[2026/09] One paper is accepted by NeurIPS </li>
   <li class="news-item">[2026/09] One paper is accepted by NDSS </li>
   <li class="news-item">[2026/09] One paper is accepted by IEEE TC </li>
